@@ -1,0 +1,5 @@
+akshare==1.20.70
+duckdb>=2.0.0
+fastapi>=0.115
+uvicorn>=0.30
+pandas>=2.2
